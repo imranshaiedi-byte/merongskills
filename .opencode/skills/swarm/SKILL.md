@@ -5,6 +5,8 @@ description: Execute tasks with maximum subagent orchestration and parallelizati
 
 # Swarm
 
+If invoked without a task, ask what to swarm.
+
 Maximize parallel execution. Token usage is not a constraint.
 
 1. Split the task into every useful independent workstream. Impose no arbitrary
